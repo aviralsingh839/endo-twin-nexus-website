@@ -1,0 +1,1263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ENDO-TWIN NEXUS — Clinical Multi-Domain Digital Twin Platform for PCOS/PCOD</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Ambient Gradient Background Mesh -->
+  <div class="ambient-mesh">
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+    <div class="glow-orb orb-3"></div>
+  </div>
+
+  <!-- Sticky Top Navigation -->
+  <header class="navbar" id="topNav">
+    <div class="nav-container">
+      <a href="#hero" class="nav-brand">
+        <span class="brand-logo-icon">
+          <svg viewBox="0 0 32 32" fill="none" width="24" height="24">
+            <path d="M16 3C8.82 3 3 8.82 3 16s5.82 13 13 13 13-5.82 13-13S23.18 3 16 3z" stroke="url(#logoGrad)" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="M10 16c2-4 4-4 6 0s4 4 6 0" stroke="#38bdf8" stroke-width="2.2" stroke-linecap="round"/>
+            <circle cx="16" cy="16" r="3" fill="#c084fc"/>
+            <defs>
+              <linearGradient id="logoGrad" x1="0" y1="0" x2="32" y2="32">
+                <stop stop-color="#38bdf8"/>
+                <stop offset="0.5" stop-color="#818cf8"/>
+                <stop offset="1" stop-color="#f43f5e"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="brand-name">ENDO-TWIN <span class="brand-sub">NEXUS</span></span>
+        <span class="brand-version-badge">v8.6 RESEARCH</span>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#overview" class="nav-tab active" data-section="overview">Overview</a>
+        <a href="#rotterdam" class="nav-tab" data-section="rotterdam">Rotterdam 2023</a>
+        <a href="#hardware" class="nav-tab" data-section="hardware">Wearable Hardware</a>
+        <a href="#digital-twin" class="nav-tab" data-section="digital-twin">Digital Twin AI</a>
+        <a href="#complications" class="nav-tab" data-section="complications">Complications</a>
+        <a href="#ultrasound" class="nav-tab" data-section="ultrasound">Ultrasound AI</a>
+        <a href="#simulator" class="nav-tab" data-section="simulator">Live Simulator</a>
+        <a href="#workstations" class="nav-tab" data-section="workstations">Workstations</a>
+        <a href="#specs" class="nav-tab" data-section="specs">Specifications</a>
+      </nav>
+
+      <div class="nav-cta">
+        <a href="#simulator" class="btn btn-primary btn-sm">▶ Run Simulation</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero-section" id="hero">
+      <div class="container hero-container">
+        <div class="hero-badge">
+          <span class="pulse-dot"></span>
+          <span>AUTONOMOUS CLINICAL MULTI-DOMAIN SURVEILLANCE &bull; 91.9% ACCURACY &bull; 0.967 ROC-AUC</span>
+        </div>
+
+        <h1 class="hero-title">
+          Continuous Infradian <span class="gradient-text">Hormone Digital Twin</span> &amp; Early PCOD Complication Surveillance
+        </h1>
+
+        <p class="hero-desc">
+          ENDO-TWIN NEXUS bridges clinical endocrinology, multi-spectral biosensors, and adaptive edge artificial intelligence. Built upon the international Rotterdam 2023 consensus, our dual-layer digital twin transforms episodic snapshot diagnostics into 24/7 continuous phenotyping, multi-organ complication surveillance, and personalized therapeutic guidance.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#simulator" class="btn btn-gradient btn-lg">
+            <span>🔬 Test Digital Twin Simulator</span>
+            <svg viewBox="0 0 20 20" fill="currentColor" width="18" height="18"><path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
+          </a>
+          <a href="#rotterdam" class="btn btn-secondary btn-lg">
+            <span>Explore Rotterdam 2023 Framework</span>
+          </a>
+        </div>
+
+        <!-- Live Telemetry Stats Strip -->
+        <div class="stats-strip">
+          <div class="stat-card">
+            <div class="stat-num gradient-text-cyan">91.91%</div>
+            <div class="stat-label">PCOS Detection Holdout Accuracy</div>
+            <div class="stat-sub">Validated on 541 multi-center cohorts</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num gradient-text-purple">0.9667</div>
+            <div class="stat-label">Ensemble ROC-AUC Score</div>
+            <div class="stat-sub">Sensitivity 86.4% &bull; Specificity 94.6%</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num gradient-text-emerald">98.09%</div>
+            <div class="stat-label">Mean Complication Accuracy</div>
+            <div class="stat-sub">Across 5 distinct multi-organ axes</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num gradient-text-pink">60 Hz</div>
+            <div class="stat-label">$CP3 Hardware Telemetry Stream</div>
+            <div class="stat-sub">Continuous PPG, RMSSD, Temp &amp; GSR</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num gradient-text-amber">100%</div>
+            <div class="stat-label">Local Edge Privacy</div>
+            <div class="stat-sub">Zero-cloud leakage &bull; Local SQLite</div>
+          </div>
+        </div>
+
+        <!-- Animated Wave Biosensor Graphic -->
+        <div class="wave-display-card">
+          <div class="wave-card-header">
+            <div class="wave-title-group">
+              <span class="live-indicator">LIVE</span>
+              <span class="wave-title">Continuous Biosensor Telemetry Waveform ($CP3 Stream Protocol)</span>
+            </div>
+            <div class="wave-tags">
+              <span class="wave-tag ppg-tag">PPG Pulse: 72 bpm</span>
+              <span class="wave-tag hrv-tag">RMSSD: 48.2 ms</span>
+              <span class="wave-tag temp-tag">Skin Temp: 34.2 °C</span>
+              <span class="wave-tag gsr-tag">GSR Tonic: 0.28 µS</span>
+            </div>
+          </div>
+          <div class="wave-canvas-wrap">
+            <canvas id="heroWaveCanvas" width="900" height="120"></canvas>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 1: ROTTERDAM 2023 CONSENSUS -->
+    <section class="section" id="rotterdam">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">DIAGNOSTIC CRITERIA</span>
+          <h2 class="section-title">The Rotterdam 2023 Diagnostic Consensus Framework</h2>
+          <p class="section-lead">
+            Polycystic Ovary Syndrome (PCOS / PCOD) affects 8–13% of reproductive-aged women, with up to 70% remaining undiagnosed globally due to the episodic nature of annual clinical visits. ENDO-TWIN NEXUS standardizes its diagnostic engine on the updated 2023 International Evidence-Based Guidelines.
+          </p>
+        </div>
+
+        <div class="phenotypes-grid">
+          <div class="phenotype-card border-purple">
+            <div class="phenotype-badge badge-purple">PHENOTYPE A &bull; CLASSIC / SEVERE</div>
+            <h3>Complete Hyperandrogenic Anovulatory PCOS</h3>
+            <p>Presents with all 3 cardinal criteria. Represents the highest clinical risk profile for insulin resistance, visceral adiposity, and metabolic syndrome.</p>
+            <ul class="criteria-list">
+              <li><span class="check-icon">✓</span> <strong>Hyperandrogenism (HA):</strong> Clinical (acne, hirsutism, alopecia) or biochemical (elevated free testosterone / FAI).</li>
+              <li><span class="check-icon">✓</span> <strong>Ovulatory Dysfunction (OD):</strong> Oligomenorrhea (&gt;35 day cycles) or secondary amenorrhea.</li>
+              <li><span class="check-icon">✓</span> <strong>Polycystic Ovaries (PCOM):</strong> &ge;20 follicles per ovary or ovarian volume &ge;10 cm³.</li>
+            </ul>
+            <div class="risk-meter-wrap">
+              <span class="risk-label">Metabolic Risk Severity:</span>
+              <span class="risk-score severe">HIGH SEVERITY (88%)</span>
+            </div>
+          </div>
+
+          <div class="phenotype-card border-blue">
+            <div class="phenotype-badge badge-blue">PHENOTYPE B &bull; ANOVULATORY</div>
+            <h3>Hyperandrogenic Anovulatory (Non-PCOM)</h3>
+            <p>Presents with marked androgen excess and cycle irregularity, but without morphological ultrasound polycystic criteria.</p>
+            <ul class="criteria-list">
+              <li><span class="check-icon">✓</span> <strong>Hyperandrogenism (HA):</strong> Documented biochemical or clinical signs.</li>
+              <li><span class="check-icon">✓</span> <strong>Ovulatory Dysfunction (OD):</strong> Chronic anovulatory cycles.</li>
+              <li><span class="cross-icon">✕</span> <strong>Polycystic Ovaries:</strong> Normal ovarian ultrasound morphology.</li>
+            </ul>
+            <div class="risk-meter-wrap">
+              <span class="risk-label">Metabolic Risk Severity:</span>
+              <span class="risk-score moderate">MODERATE-HIGH (74%)</span>
+            </div>
+          </div>
+
+          <div class="phenotype-card border-cyan">
+            <div class="phenotype-badge badge-cyan">PHENOTYPE C &bull; OVULATORY</div>
+            <h3>Ovulatory PCOS (Hyperandrogenic Ultrasound-Positive)</h3>
+            <p>Presents with elevated androgens and polycystic morphology, but retains relatively regular menstrual cyclicity.</p>
+            <ul class="criteria-list">
+              <li><span class="check-icon">✓</span> <strong>Hyperandrogenism (HA):</strong> Elevated DHEA-S, testosterone, or clinical hirsutism.</li>
+              <li><span class="cross-icon">✕</span> <strong>Ovulatory Dysfunction:</strong> Regular menses (21–35 days).</li>
+              <li><span class="check-icon">✓</span> <strong>Polycystic Ovaries:</strong> PCOM confirmed by follicle contour sonography.</li>
+            </ul>
+            <div class="risk-meter-wrap">
+              <span class="risk-label">Metabolic Risk Severity:</span>
+              <span class="risk-score mild">MODERATE (58%)</span>
+            </div>
+          </div>
+
+          <div class="phenotype-card border-emerald">
+            <div class="phenotype-badge badge-emerald">PHENOTYPE D &bull; NON-ANDROGENIC</div>
+            <h3>Normoandrogenic Anovulatory PCOS</h3>
+            <p>Presents with menstrual irregularity and polycystic ovarian morphology, without hyperandrogenism (requires rigorous exclusion of secondary causes).</p>
+            <ul class="criteria-list">
+              <li><span class="cross-icon">✕</span> <strong>Hyperandrogenism:</strong> Normal free androgen index &amp; androgen panel.</li>
+              <li><span class="check-icon">✓</span> <strong>Ovulatory Dysfunction (OD):</strong> Inconsistent cycle length (&gt;35 days).</li>
+              <li><span class="check-icon">✓</span> <strong>Polycystic Ovaries (PCOM):</strong> Multi-follicular acoustic appearance.</li>
+            </ul>
+            <div class="risk-meter-wrap">
+              <span class="risk-label">Metabolic Risk Severity:</span>
+              <span class="risk-score low">LOW-MODERATE (42%)</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Biomarker Reference Table -->
+        <div class="biomarker-table-card">
+          <h3 class="card-subtitle">Endocrine &amp; Physiological Biomarker Reference Matrix</h3>
+          <div class="table-responsive">
+            <table class="bio-table">
+              <thead>
+                <tr>
+                  <th>Biomarker / Assay</th>
+                  <th>Normal Physiological Range</th>
+                  <th>PCOS / PCOD Clinical Threshold</th>
+                  <th>Clinical Significance &amp; Physiological Mechanism</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>LH / FSH Ratio</strong></td>
+                  <td>1.0 : 1.0 (approx 1:1)</td>
+                  <td>&ge; 2.0 : 1.0 (or &gt; 2.5)</td>
+                  <td>Accelerated GnRH pulse frequency preferentially increases LH secretion, triggering theca cell hyperandrogenism while impairing FSH-mediated follicle maturation.</td>
+                </tr>
+                <tr>
+                  <td><strong>Free Testosterone / FAI</strong></td>
+                  <td>FAI &lt; 4.5% &bull; Free T &lt; 0.5 ng/dL</td>
+                  <td>FAI &gt; 5.0% &bull; Free T &gt; 0.8 ng/dL</td>
+                  <td>Biochemical hyperandrogenism; drives terminal hair hirsutism, cystic acne, and androgenic follicular arrest.</td>
+                </tr>
+                <tr>
+                  <td><strong>Anti-Müllerian Hormone (AMH)</strong></td>
+                  <td>1.5 – 3.8 ng/mL</td>
+                  <td>&gt; 4.0 – 5.5 ng/mL</td>
+                  <td>Produced by granulosa cells of preantral follicles; excessive circulating levels reflect expanded growing follicle pool and inhibit FSH recruitment.</td>
+                </tr>
+                <tr>
+                  <td><strong>SHBG (Sex Hormone-Binding Globulin)</strong></td>
+                  <td>30 – 100 nmol/L</td>
+                  <td>&lt; 25 nmol/L</td>
+                  <td>Hepatic SHBG synthesis is suppressed by hyperinsulinemia, leading to elevated bioavailable, unbound circulating free testosterone.</td>
+                </tr>
+                <tr>
+                  <td><strong>Fasting Glucose &amp; HOMA-IR</strong></td>
+                  <td>Glucose &lt; 95 mg/dL &bull; HOMA-IR &lt; 2.0</td>
+                  <td>Glucose &ge; 100 mg/dL &bull; HOMA-IR &gt; 2.5</td>
+                  <td>Peripheral insulin resistance; exacerbates ovarian androgen production and increases lifetime risk for Type 2 Diabetes Mellitus.</td>
+                </tr>
+                <tr>
+                  <td><strong>Nocturnal Basal Body Temp Shift</strong></td>
+                  <td>Biphasic (+0.3°C to +0.5°C luteal shift)</td>
+                  <td>Monophasic / erratic (&lt;0.15°C shift)</td>
+                  <td>Absence of luteal thermogenic progesterone elevation, reflecting anovulation or blunted corpus luteum function.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: HARDWARE & BIOSENSORS -->
+    <section class="section section-dark" id="hardware">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">EDGE HARDWARE ARCHITECTURE</span>
+          <h2 class="section-title">Multi-Spectral Wearable Sensor Suite &amp; $CP3 Framing Protocol</h2>
+          <p class="section-lead">
+            ENDO-TWIN NEXUS operates with custom clinical-grade edge hardware powered by the dual-core ESP32-S3 microcontroller, synchronizing 5 non-invasive physiological biosensors at up to 60 Hz over the resilient, checksum-protected $CP3 serial/BLE telemetry protocol.
+          </p>
+        </div>
+
+        <div class="hardware-grid">
+          <div class="hw-card">
+            <div class="hw-icon hw-icon-blue">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+            </div>
+            <h4>Dual-Wavelength PPG Pulse Sensor</h4>
+            <p class="hw-desc">525 nm Green &amp; 660 nm Red/IR optical photoplethysmography detecting micro-vascular blood volume pulsations.</p>
+            <div class="hw-specs">
+              <span><strong>Metrics:</strong> Pulse Rate (BPM), HRV RMSSD, SDNN, LF/HF Ratio</span>
+              <span><strong>Sampling:</strong> 60 Hz real-time stream with motion artifact filtering</span>
+            </div>
+          </div>
+
+          <div class="hw-card">
+            <div class="hw-icon hw-icon-pink">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 14.76V3.5a2.5 2.5 0 00-5 0v11.26a4.5 4.5 0 105 0z"/></svg>
+            </div>
+            <h4>High-Precision Skin Thermistor</h4>
+            <p class="hw-desc">Calibrated medical-grade thermistor measuring continuous distal skin temperature with 0.05°C thermal sensitivity.</p>
+            <div class="hw-specs">
+              <span><strong>Metrics:</strong> Basal Body Temp (BBT) nadir, biphasic progesterone shift</span>
+              <span><strong>Clinical Aim:</strong> Detection of ovulatory phase transition and circadian rhythm</span>
+            </div>
+          </div>
+
+          <div class="hw-card">
+            <div class="hw-icon hw-icon-purple">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+            </div>
+            <h4>Electrodermal Activity (GSR / EDA)</h4>
+            <p class="hw-desc">Dual silver-chloride dry electrodes detecting autonomic nervous system skin conductance fluctuations driven by eccrine glands.</p>
+            <div class="hw-specs">
+              <span><strong>Metrics:</strong> Tonic skin conductance level (SCL), phasic micro-sweat spikes</span>
+              <span><strong>Clinical Aim:</strong> Continuous sympathetic autonomic stress monitoring</span>
+            </div>
+          </div>
+
+          <div class="hw-card">
+            <div class="hw-icon hw-icon-emerald">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/></svg>
+            </div>
+            <h4>6-DOF IMU Accelerometer / Gyro</h4>
+            <p class="hw-desc">Low-power MPU-6050 3-axis accelerometer and gyroscope tracking physical actigraphy, gait cadence, and posture.</p>
+            <div class="hw-specs">
+              <span><strong>Metrics:</strong> Daily steps, MET energy expenditure, sleep posture rest score</span>
+              <span><strong>Clinical Aim:</strong> Circadian rest-activity rhythm and sedentary duration</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Protocol Terminal Card -->
+        <div class="protocol-card">
+          <div class="protocol-header">
+            <div class="window-controls">
+              <span class="ctrl ctrl-red"></span>
+              <span class="ctrl ctrl-yellow"></span>
+              <span class="ctrl ctrl-green"></span>
+            </div>
+            <span class="protocol-title">Standardized Telemetry Packet Specification: $CP3 Protocol</span>
+            <span class="baud-tag">115200 Baud &bull; BLE GATT Service 0x180D &bull; CRC-8 Verified</span>
+          </div>
+          <div class="protocol-body">
+            <pre class="code-block"><code><span class="comment">// Standard $CP3 9-Field Telemetry Packet Format:</span>
+<span class="highlight-str">$CP3</span>,<span class="var">&lt;timestamp_epoch&gt;</span>,<span class="var">&lt;hr_bpm&gt;</span>,<span class="var">&lt;rmssd_ms&gt;</span>,<span class="var">&lt;skin_temp_c&gt;</span>,<span class="var">&lt;gsr_tonic_us&gt;</span>,<span class="var">&lt;steps_count&gt;</span>,<span class="var">&lt;spo2_pct&gt;</span>,<span class="var">&lt;status_code&gt;</span>*<span class="crc">&lt;CRC8&gt;</span>\r\n
+
+<span class="comment">// Live Wire Telemetry Stream Example:</span>
+<span class="stream-line"><span class="highlight-str">$CP3</span>,1791144000,72.4,48.2,34.18,0.285,5420,98.2,OK*4E</span>
+<span class="stream-line"><span class="highlight-str">$CP3</span>,1791144001,72.8,47.9,34.19,0.284,5421,98.0,OK*5A</span>
+<span class="stream-line"><span class="highlight-str">$CP3</span>,1791144002,73.1,48.6,34.18,0.286,5422,98.1,OK*3F</span></code></pre>
+          </div>
+          <div class="protocol-footer">
+            <div class="hw-chip">ESP32-S3 Dual Core 240MHz</div>
+            <div class="hw-chip">Hardware USB-CDC Serial</div>
+            <div class="hw-chip">Bluetooth Low Energy 5.0</div>
+            <div class="hw-chip">WiFi Fallback WebSocket</div>
+            <div class="hw-chip">Local CRC-8 Validation</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: DIGITAL TWIN AI ARCHITECTURE -->
+    <section class="section" id="digital-twin">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">ARTIFICIAL INTELLIGENCE ARCHITECTURE</span>
+          <h2 class="section-title">Dual-Layer Digital Twin: Foundation Ensemble &amp; Adaptive Twin</h2>
+          <p class="section-lead">
+            Traditional AI relies on single-point snapshot classification. ENDO-TWIN NEXUS introduces a hierarchical dual-layer architecture: a population foundation ensemble trained on multi-center clinical cohorts, coupled with an online, personal adaptive twin that calibrates against each individual’s infradian cycle baseline.
+          </p>
+        </div>
+
+        <div class="twin-architecture-grid">
+          <div class="twin-layer-card layer-1">
+            <div class="layer-tag tag-blue">LAYER 1 &bull; POPULATION ENSEMBLE</div>
+            <h3>Population Foundation Ensemble Model</h3>
+            <p>Trained across 541 clinical cohorts with 14 physiological and metabolic features. Combines non-linear decision trees with linear regularizers for robust generalizability without overfitting.</p>
+            <div class="model-stack-list">
+              <div class="model-item">
+                <span class="model-name">HistGradientBoostingClassifier</span>
+                <span class="model-role">Captures non-linear biomarker interactions &amp; missing data handles</span>
+              </div>
+              <div class="model-item">
+                <span class="model-name">Calibrated Random Forest</span>
+                <span class="model-role">150 decision trees; minimizes variance and sensor noise sensitivity</span>
+              </div>
+              <div class="model-item">
+                <span class="model-name">ElasticNet Logistic Regression</span>
+                <span class="model-role">L1/L2 regularized; ensures smooth probability calibration</span>
+              </div>
+            </div>
+            <div class="metrics-badge-row">
+              <span class="met-pill">Accuracy: 91.91%</span>
+              <span class="met-pill">ROC-AUC: 0.9667</span>
+              <span class="met-pill">F1-Score: 0.8736</span>
+              <span class="met-pill">Sensitivity: 86.36%</span>
+            </div>
+          </div>
+
+          <div class="twin-layer-card layer-2">
+            <div class="layer-tag tag-purple">LAYER 2 &bull; ADAPTIVE PERSONAL TWIN</div>
+            <h3>Online Adaptive Personal Digital Twin</h3>
+            <p>Every woman possesses a unique physiological setpoint. Layer 2 continuously updates an individualized baseline anchor using quality-weighted exponential moving averages (EWMA) and dynamic Z-score tracking.</p>
+            <div class="twin-math-box">
+              <div class="math-title">Continuous Infradian Baseline Update:</div>
+              <div class="math-formula">
+                $$\bar{\mu}_t = \alpha \cdot x_t + (1 - \alpha) \cdot \bar{\mu}_{t-1}$$
+                $$Z_t = \frac{x_t - \bar{\mu}_{\text{phase}(t)}}{\sigma_{\text{phase}(t)}}$$
+              </div>
+              <p class="math-explain">Where \(\alpha = 0.08\) is calibrated to filter daily transient stress spikes while dynamically tracking luteal phase temperature shifts and parasympathetic autonomic baseline variations.</p>
+            </div>
+            <div class="twin-capabilities">
+              <span class="cap-item">✓ Infradian Menstrual Phase Alignment</span>
+              <span class="cap-item">✓ Baseline Drift Compensation</span>
+              <span class="cap-item">✓ Zero Cloud Leakage (Local Storage)</span>
+              <span class="cap-item">✓ Sensor Drop Compensation</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: COMPLICATION SURVEILLANCE -->
+    <section class="section section-dark" id="complications">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">MULTI-ORGAN SURVEILLANCE</span>
+          <h2 class="section-title">Autonomous Complication Detection (5 Clinical Domains)</h2>
+          <p class="section-lead">
+            PCOS is fundamentally a systemic metabolic and neuroendocrine disorder. ENDO-TWIN NEXUS continuously monitors 5 multi-organ complication axes, delivering verified holdout test accuracy of 98.09% across all domains.
+          </p>
+        </div>
+
+        <div class="complications-grid">
+          <div class="comp-card">
+            <div class="comp-head">
+              <span class="comp-icon icon-emerald">🩸</span>
+              <div class="comp-title-wrap">
+                <h4>Glycemic &amp; Insulin Resistance</h4>
+                <span class="comp-sub">Pancreatic Beta-Cell &amp; Peripheral Glucose</span>
+              </div>
+            </div>
+            <p class="comp-desc">Surveils fasting glucose drift, HOMA-IR progression, and reactive postprandial hypoglycemia. Early detection prevents transition to impaired glucose tolerance and Type 2 Diabetes.</p>
+            <div class="comp-stats-bar">
+              <div class="comp-stat-item">
+                <span class="c-val">100.0%</span>
+                <span class="c-lbl">Accuracy</span>
+              </div>
+              <div class="comp-stat-item">
+                <span class="c-val">1.0000</span>
+                <span class="c-lbl">ROC-AUC</span>
+              </div>
+              <div class="comp-stat-item">
+                <span class="c-val">100.0%</span>
+                <span class="c-lbl">Sensitivity</span>
+              </div>
+            </div>
+            <div class="comp-verdict status-accurate">● VERIFIED ACCURATE</div>
+          </div>
+
+          <div class="comp-card">
+            <div class="comp-head">
+              <span class="comp-icon icon-rose">❤️</span>
+              <div class="comp-title-wrap">
+                <h4>Cardiovascular &amp; Blood Pressure</h4>
+                <span class="comp-sub">Endothelial Strain &amp; Nocturnal Non-Dipping</span>
+              </div>
+            </div>
+            <p class="comp-desc">Monitors systolic/diastolic arterial pressures, pulse transit time, and autonomic vagal withdrawal to detect pre-hypertension and atherogenic cardiovascular risks.</p>
+            <div class="comp-stats-bar">
+              <div class="comp-stat-item">
+                <span class="c-val">98.53%</span>
+                <span class="c-lbl">Accuracy</span>
+              </div>
+              <div class="comp-stat-item">
+                <span class="c-val">0.9950</span>
+                <span class="c-lbl">ROC-AUC</span>
+              </div>
+              <div class="comp-stat-item">
+                <span class="c-val">99.25%</span>
+                <span class="c-lbl">Specificity</span>
+              </div>
+            </div>
+            <div class="comp-verdict status-accurate">● VERIFIED ACCURATE</div>
+          </div>
+
+          <div class="comp-card">
+            <div class="comp-head">
+              <span class="comp-icon icon-amber">⚖️</span>
+              <div class="comp-title-wrap">
+                <h4>Metabolic Homeostasis &amp; Adiposity</h4>
+                <span class="comp-sub">Visceral Fat &amp; Leptin-Adiponectin Balance</span>
+              </div>
+            </div>
+            <p class="comp-desc">Tracks longitudinal BMI drift, waist-to-hip ratio dynamics, and energy balance to identify central adiposity and subclinical chronic inflammation.</p>
+            <div class="comp-stats-bar">
+              <div class="comp-stat-item">
+                <span class="c-val">99.26%</span>
+                <span class="c-lbl">Accuracy</span>
+              </div>
+              <div class="comp-stat-item">
+                <span class="c-val">1.0000</span>
+                <span class="c-lbl">ROC-AUC</span>
+              </div>
+              <div class="comp-stat-item">
+                <span class="c-val">100.0%</span>
+                <span class="c-lbl">Sensitivity</span>
+              </div>
+            </div>
+            <div class="comp-verdict status-accurate">● VERIFIED ACCURATE</div>
+          </div>
+
+          <div class="comp-card">
+            <div class="comp-head">
+              <span class="comp-icon icon-purple">🌸</span>
+              <div class="comp-title-wrap">
+                <h4>Endometrial &amp; Cycle Dysfunction</h4>
+                <span class="comp-sub">Unopposed Estrogen &amp; Atypical Bleeding</span>
+              </div>
+            </div>
+            <p class="comp-desc">Evaluates chronic oligomenorrhea (&gt;45 days) and unopposed estrogen exposure to detect risk of endometrial hyperplasia and anovulatory bleeding.</p>
+            <div class="comp-stats-bar">
+              <div class="comp-stat-item">
+                <span class="c-val">100.0%</span>
+                <span class="c-lbl">Accuracy</span>
+              </div>
+              <div class="comp-stat-item">
+                <span class="c-val">1.0000</span>
+                <span class="c-lbl">ROC-AUC</span>
+              </div>
+              <div class="comp-stat-item">
+                <span class="c-val">100.0%</span>
+                <span class="c-lbl">Sensitivity</span>
+              </div>
+            </div>
+            <div class="comp-verdict status-accurate">● VERIFIED ACCURATE</div>
+          </div>
+
+          <div class="comp-card">
+            <div class="comp-head">
+              <span class="comp-icon icon-cyan">🌙</span>
+              <div class="comp-title-wrap">
+                <h4>Autonomic &amp; Circadian-Stress Strain</h4>
+                <span class="comp-sub">Vagal Withdrawal &amp; Nocturnal EDA Elevation</span>
+              </div>
+            </div>
+            <p class="comp-desc">Quantifies blunted heart rate variability (RMSSD), nocturnal hyper-arousal via tonic GSR, and sleep fragmentation indicative of chronic HPA axis dysregulation.</p>
+            <div class="comp-stats-bar">
+              <div class="comp-stat-item">
+                <span class="c-val">92.65%</span>
+                <span class="c-lbl">Accuracy</span>
+              </div>
+              <div class="comp-stat-item">
+                <span class="c-val">0.9774</span>
+                <span class="c-lbl">ROC-AUC</span>
+              </div>
+              <div class="comp-stat-item">
+                <span class="c-val">94.06%</span>
+                <span class="c-lbl">Specificity</span>
+              </div>
+            </div>
+            <div class="comp-verdict status-accurate">● VERIFIED ACCURATE</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: ULTRASOUND SONOGRAM AI -->
+    <section class="section" id="ultrasound">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">COMPUTER VISION DIAGNOSTICS</span>
+          <h2 class="section-title">Ultrasound Sonogram AI: Follicle Contour Detection</h2>
+          <p class="section-lead">
+            ENDO-TWIN NEXUS integrates multimodal computer vision for automated pelvic ultrasound sonogram analysis. The system segments hypoechoic follicles, quantifies antral follicle count (AFC), and calculates ovarian volume via prolate ellipsoid geometry.
+          </p>
+        </div>
+
+        <div class="ultrasound-showcase">
+          <div class="us-viewport-card">
+            <div class="us-toolbar">
+              <span class="us-title">PELVIC ULTRASOUND SCAN &bull; TRANSABDOMINAL MODALITY</span>
+              <div class="us-controls">
+                <button class="us-btn active" id="btnToggleOverlay">Overlay: AI Bounding Contours</button>
+                <button class="us-btn" id="btnResetView">Zoom 1.0x</button>
+              </div>
+            </div>
+            <div class="us-display" id="usDisplayArea">
+              <!-- Simulated Ultrasound Sonogram with SVG Overlay -->
+              <svg viewBox="0 0 600 360" class="us-svg" id="usSvg">
+                <defs>
+                  <radialGradient id="acousticBeam" cx="50%" cy="0%" r="90%">
+                    <stop offset="0%" stop-color="#2a334d" stop-opacity="0.8"/>
+                    <stop offset="60%" stop-color="#121829" stop-opacity="0.95"/>
+                    <stop offset="100%" stop-color="#070c18" stop-opacity="1"/>
+                  </radialGradient>
+                  <filter id="noiseFilter">
+                    <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" stitchTiles="stitch"/>
+                    <feColorMatrix type="matrix" values="0 0 0 0 0.4  0 0 0 0 0.4  0 0 0 0 0.4  0 0 0 0.25 0"/>
+                    <feBlend mode="screen"/>
+                  </filter>
+                </defs>
+                <rect width="600" height="360" fill="#060a15"/>
+                <!-- Sector Probe Cone -->
+                <path d="M220 10 L380 10 L540 350 L60 350 Z" fill="url(#acousticBeam)"/>
+                <!-- Ovarian Stroma Ellipse -->
+                <ellipse cx="300" cy="180" rx="140" ry="95" fill="#18233c" stroke="#334155" stroke-width="2" stroke-dasharray="4 2"/>
+                <text x="300" y="185" fill="#475569" font-size="11" text-anchor="middle" font-family="monospace">Central Dense Stroma (Echogenic)</text>
+
+                <!-- Subcortical Follicle Contours (String of Pearls) -->
+                <g id="follicleContours" class="ai-overlay-group">
+                  <!-- Follicle 1 -->
+                  <circle cx="200" cy="130" r="14" fill="#080e1c" stroke="#38bdf8" stroke-width="1.8"/>
+                  <rect x="180" y="110" width="40" height="40" fill="none" stroke="#38bdf8" stroke-dasharray="2 2" stroke-width="1"/>
+                  <text x="180" y="105" fill="#38bdf8" font-size="9" font-family="monospace">F1: 6.8mm (98%)</text>
+
+                  <!-- Follicle 2 -->
+                  <circle cx="240" cy="105" r="16" fill="#080e1c" stroke="#38bdf8" stroke-width="1.8"/>
+                  <rect x="218" y="83" width="44" height="44" fill="none" stroke="#38bdf8" stroke-dasharray="2 2" stroke-width="1"/>
+                  <text x="218" y="80" fill="#38bdf8" font-size="9" font-family="monospace">F2: 7.4mm (96%)</text>
+
+                  <!-- Follicle 3 -->
+                  <circle cx="295" cy="98" r="15" fill="#080e1c" stroke="#38bdf8" stroke-width="1.8"/>
+                  <text x="295" y="75" fill="#38bdf8" font-size="9" font-family="monospace" text-anchor="middle">F3: 7.1mm</text>
+
+                  <!-- Follicle 4 -->
+                  <circle cx="355" cy="108" r="13" fill="#080e1c" stroke="#38bdf8" stroke-width="1.8"/>
+                  <text x="355" y="88" fill="#38bdf8" font-size="9" font-family="monospace" text-anchor="middle">F4: 6.2mm</text>
+
+                  <!-- Follicle 5 -->
+                  <circle cx="400" cy="135" r="17" fill="#080e1c" stroke="#38bdf8" stroke-width="1.8"/>
+                  <text x="400" y="112" fill="#38bdf8" font-size="9" font-family="monospace" text-anchor="middle">F5: 8.2mm (Dominant)</text>
+
+                  <!-- Follicle 6 -->
+                  <circle cx="420" cy="180" r="14" fill="#080e1c" stroke="#38bdf8" stroke-width="1.8"/>
+                  <text x="420" y="208" fill="#38bdf8" font-size="9" font-family="monospace" text-anchor="middle">F6: 6.5mm</text>
+
+                  <!-- Follicle 7 -->
+                  <circle cx="395" cy="225" r="15" fill="#080e1c" stroke="#38bdf8" stroke-width="1.8"/>
+                  <text x="395" y="252" fill="#38bdf8" font-size="9" font-family="monospace" text-anchor="middle">F7: 7.0mm</text>
+
+                  <!-- Follicle 8 -->
+                  <circle cx="345" cy="250" r="13" fill="#080e1c" stroke="#38bdf8" stroke-width="1.8"/>
+                  <text x="345" y="275" fill="#38bdf8" font-size="9" font-family="monospace" text-anchor="middle">F8: 6.1mm</text>
+
+                  <!-- Follicle 9 -->
+                  <circle cx="285" cy="255" r="14" fill="#080e1c" stroke="#38bdf8" stroke-width="1.8"/>
+                  <text x="285" y="280" fill="#38bdf8" font-size="9" font-family="monospace" text-anchor="middle">F9: 6.7mm</text>
+
+                  <!-- Follicle 10 -->
+                  <circle cx="230" cy="245" r="13" fill="#080e1c" stroke="#38bdf8" stroke-width="1.8"/>
+                  <text x="230" y="270" fill="#38bdf8" font-size="9" font-family="monospace" text-anchor="middle">F10: 6.3mm</text>
+
+                  <!-- Follicle 11 -->
+                  <circle cx="185" cy="220" r="15" fill="#080e1c" stroke="#38bdf8" stroke-width="1.8"/>
+                  <text x="185" y="245" fill="#38bdf8" font-size="9" font-family="monospace" text-anchor="middle">F11: 7.2mm</text>
+
+                  <!-- Follicle 12 -->
+                  <circle cx="170" cy="175" r="14" fill="#080e1c" stroke="#38bdf8" stroke-width="1.8"/>
+                  <text x="170" y="198" fill="#38bdf8" font-size="9" font-family="monospace" text-anchor="middle">F12: 6.4mm</text>
+                </g>
+              </svg>
+            </div>
+            <div class="us-status-bar">
+              <span>● Model: Multimodal Follicle Contour Net v2.4</span>
+              <span>Inference Time: 18.4 ms (Edge CPU)</span>
+              <span class="status-pass">PCOM PATTERN DETECTED (&ge;12 FOLLICLES)</span>
+            </div>
+          </div>
+
+          <div class="us-metrics-panel">
+            <h3>Automated Morphological Biomarkers</h3>
+            <div class="us-metric-row">
+              <span class="m-label">Antral Follicle Count (Single Cross-Section):</span>
+              <span class="m-val highlight">12 Follicles (Projected total: 24)</span>
+            </div>
+            <div class="us-metric-row">
+              <span class="m-label">Rotterdam 2023 Threshold:</span>
+              <span class="m-val">&ge; 20 follicles per whole ovary</span>
+            </div>
+            <div class="us-metric-row">
+              <span class="m-label">Maximum Follicle Diameter:</span>
+              <span class="m-val">8.2 mm (Arrested 2–9 mm size class)</span>
+            </div>
+            <div class="us-metric-row">
+              <span class="m-label">Ovarian Volume (Ellipsoid Formula):</span>
+              <span class="m-val highlight">10.4 cm³ (&ge;10 cm³ positive threshold)</span>
+            </div>
+            <div class="us-metric-row">
+              <span class="m-label">Stromal Echogenicity Ratio:</span>
+              <span class="m-val">1.38 (Elevated central stroma)</span>
+            </div>
+            <div class="us-metric-row">
+              <span class="m-label">Arrangement Morphology:</span>
+              <span class="m-val">Peripheral "String of Pearls" Distribution</span>
+            </div>
+
+            <div class="us-calc-box">
+              <span class="calc-title">Volume Calculation:</span>
+              <code>V = 0.523 × D₁ × D₂ × D₃ = 0.523 × 3.6cm × 2.8cm × 2.0cm = 10.4 cm³</code>
+            </div>
+
+            <div class="us-verdict-box">
+              <strong>Diagnostic Interpretation:</strong> Morphological pattern demonstrates definitive Polycystic Ovarian Morphology (PCOM), meeting Rotterdam Criterion 3 with high statistical confidence.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: INTERACTIVE SIMULATOR / PLAYGROUND -->
+    <section class="section section-dark" id="simulator">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">INTERACTIVE LAB</span>
+          <h2 class="section-title">Digital Twin Inference Simulator &amp; Risk Playground</h2>
+          <p class="section-lead">
+            Interact directly with the mathematical scoring engine running the trained ensemble logic. Adjust physiological biomarkers below to observe real-time risk index recalibration, diagnostic classification, and multi-domain complication trajectories.
+          </p>
+        </div>
+
+        <div class="sim-container">
+          <!-- Left: Sliders Panel -->
+          <div class="sim-sliders-panel">
+            <div class="panel-header">
+              <h3>Physiological &amp; Endocrine Biomarkers</h3>
+              <button class="btn btn-sm btn-outline" id="btnResetDefaults">Reset to Default Profile</button>
+            </div>
+
+            <div class="slider-group">
+              <div class="slider-label-row">
+                <label for="simAge">Patient Age:</label>
+                <span class="slider-val" id="valAge">24 yrs</span>
+              </div>
+              <input type="range" id="simAge" min="16" max="48" value="24" step="1">
+            </div>
+
+            <div class="slider-group">
+              <div class="slider-label-row">
+                <label for="simBmi">Body Mass Index (BMI):</label>
+                <span class="slider-val" id="valBmi">27.2 kg/m²</span>
+              </div>
+              <input type="range" id="simBmi" min="17.0" max="42.0" value="27.2" step="0.1">
+            </div>
+
+            <div class="slider-group">
+              <div class="slider-label-row">
+                <label for="simGlucose">Fasting Blood Glucose:</label>
+                <span class="slider-val" id="valGlucose">104 mg/dL</span>
+              </div>
+              <input type="range" id="simGlucose" min="70" max="160" value="104" step="1">
+            </div>
+
+            <div class="slider-group">
+              <div class="slider-label-row">
+                <label for="simBp">Systolic Blood Pressure:</label>
+                <span class="slider-val" id="valBp">124 mmHg</span>
+              </div>
+              <input type="range" id="simBp" min="90" max="165" value="124" step="1">
+            </div>
+
+            <div class="slider-group">
+              <div class="slider-label-row">
+                <label for="simHr">Resting Heart Rate:</label>
+                <span class="slider-val" id="valHr">78 bpm</span>
+              </div>
+              <input type="range" id="simHr" min="50" max="110" value="78" step="1">
+            </div>
+
+            <div class="slider-group">
+              <div class="slider-label-row">
+                <label for="simHrv">Heart Rate Variability (RMSSD):</label>
+                <span class="slider-val" id="valHrv">32 ms</span>
+              </div>
+              <input type="range" id="simHrv" min="12" max="95" value="32" step="1">
+            </div>
+
+            <div class="slider-group">
+              <div class="slider-label-row">
+                <label for="simTemp">Continuous Distal Skin Temp:</label>
+                <span class="slider-val" id="valTemp">34.2 °C</span>
+              </div>
+              <input type="range" id="simTemp" min="33.0" max="36.5" value="34.2" step="0.1">
+            </div>
+
+            <div class="slider-group">
+              <div class="slider-label-row">
+                <label for="simCycleLen">Average Menstrual Cycle Length:</label>
+                <span class="slider-val" id="valCycleLen">42 days</span>
+              </div>
+              <input type="range" id="simCycleLen" min="21" max="90" value="42" step="1">
+            </div>
+
+            <div class="slider-group-toggle">
+              <label>Cycle Regularity:</label>
+              <div class="toggle-btn-group">
+                <button class="toggle-btn active" id="btnToggleIrreg" data-val="1">Irregular / Oligomenorrhea</button>
+                <button class="toggle-btn" id="btnToggleReg" data-val="0">Regular (28±3 Days)</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Real-Time Prediction & Complication Dashboard -->
+          <div class="sim-results-panel">
+            <div class="results-header">
+              <h3>Real-Time Digital Twin Inference</h3>
+              <span class="calc-badge">Edge ML Latency: 1.2 ms</span>
+            </div>
+
+            <!-- Main Score Ring Card -->
+            <div class="score-card">
+              <div class="gauge-ring-wrap">
+                <svg viewBox="0 0 160 160" class="gauge-svg">
+                  <circle cx="80" cy="80" r="68" class="gauge-track"/>
+                  <circle cx="80" cy="80" r="68" class="gauge-fill" id="simGaugeFill"/>
+                </svg>
+                <div class="gauge-content">
+                  <span class="gauge-pct" id="simScorePct">74%</span>
+                  <span class="gauge-lbl">PCOS Risk</span>
+                </div>
+              </div>
+
+              <div class="score-summary">
+                <div class="verdict-pill status-elevated" id="simVerdictBadge">HIGH PROBABILITY PCOS PHENOTYPE</div>
+                <h4 id="simVerdictTitle">Oligomenorrheic Metabolic Profile</h4>
+                <p id="simVerdictDesc">
+                  Simulation reflects elevated likelihood of PCOS Phenotype A or B, characterized by prolonged cycle interval (&gt;35 days), impaired fasting glucose, and diminished vagal parasympathetic tone.
+                </p>
+              </div>
+            </div>
+
+            <!-- Complication Surveillance Breakdown -->
+            <div class="sim-complications-card">
+              <h4>Multi-Domain Complication Risk Surveillance:</h4>
+              
+              <div class="comp-progress-item">
+                <div class="comp-progress-header">
+                  <span>🩸 Glycemic / Insulin Resistance Risk</span>
+                  <span class="comp-pct-lbl" id="compPctGlycemic">68%</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-bar bar-glycemic" id="barGlycemic" style="width: 68%;"></div>
+                </div>
+              </div>
+
+              <div class="comp-progress-item">
+                <div class="comp-progress-header">
+                  <span>❤️ Cardiovascular / Blood Pressure Strain</span>
+                  <span class="comp-pct-lbl" id="compPctCardio">54%</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-bar bar-cardio" id="barCardio" style="width: 54%;"></div>
+                </div>
+              </div>
+
+              <div class="comp-progress-item">
+                <div class="comp-progress-header">
+                  <span>⚖️ Metabolic Homeostasis &amp; Adiposity</span>
+                  <span class="comp-pct-lbl" id="compPctMetabolic">72%</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-bar bar-metabolic" id="barMetabolic" style="width: 72%;"></div>
+                </div>
+              </div>
+
+              <div class="comp-progress-item">
+                <div class="comp-progress-header">
+                  <span>🌸 Endometrial / Hyperplasia Risk</span>
+                  <span class="comp-pct-lbl" id="compPctEndometrial">80%</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-bar bar-endometrial" id="barEndometrial" style="width: 80%;"></div>
+                </div>
+              </div>
+
+              <div class="comp-progress-item">
+                <div class="comp-progress-header">
+                  <span>🌙 Autonomic &amp; Stress Strain</span>
+                  <span class="comp-pct-lbl" id="compPctAutonomic">62%</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-bar bar-autonomic" id="barAutonomic" style="width: 62%;"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Actionable Twin Recommendation -->
+            <div class="sim-insight-card">
+              <span class="insight-icon">💡</span>
+              <div class="insight-text">
+                <strong>Personalized Clinical Action Recommendation:</strong>
+                <p id="simRecommendationText">
+                  Recommend 75g Oral Glucose Tolerance Test (OGTT), complete fasting androgen panel (Total T, DHEA-S, SHBG), and luteal phase progesterone tracking to verify anovulation.
+                </p>
+              </div>
+            </div>
+
+            <!-- Explainable AI (XAI) Feature Attribution Waterfall -->
+            <div class="sim-complications-card" style="margin-top: 14px; border-left: 4px solid #10b981;">
+              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
+                <h4 style="margin: 0; color: #34d399;">🔍 Explainable AI (XAI) Local Feature Attribution:</h4>
+                <span class="calc-badge" style="background: rgba(16, 185, 129, 0.15); color: #34d399; border: 1px solid rgba(16, 185, 129, 0.3);">Baseline Population: 32.7%</span>
+              </div>
+              <p style="font-size: 0.85rem; color: #94a3b8; margin-bottom: 10px;">
+                Standardized SHAP-style local attributions highlighting driving risk factors and protective counterweights.
+              </p>
+              <div style="display: flex; flex-direction: column; gap: 8px; font-family: monospace; font-size: 0.82rem;">
+                <div style="display: flex; justify-content: space-between; padding: 6px 10px; background: rgba(239, 68, 68, 0.1); border-radius: 4px; border-left: 3px solid #ef4444;">
+                  <span>▲ Menstrual Irregularity (Oligomenorrhea)</span>
+                  <span style="color: #f87171; font-weight: bold;">+22.0% Risk</span>
+                </div>
+                <div style="display: flex; justify-content: space-between; padding: 6px 10px; background: rgba(239, 68, 68, 0.1); border-radius: 4px; border-left: 3px solid #ef4444;">
+                  <span>▲ Follicle Pool Expansion (&gt; 12-20 follicles)</span>
+                  <span style="color: #f87171; font-weight: bold;">+18.5% Risk</span>
+                </div>
+                <div style="display: flex; justify-content: space-between; padding: 6px 10px; background: rgba(239, 68, 68, 0.1); border-radius: 4px; border-left: 3px solid #ef4444;">
+                  <span>▲ Anti-Müllerian Hormone (AMH &ge; 5.0 ng/mL)</span>
+                  <span style="color: #f87171; font-weight: bold;">+15.2% Risk</span>
+                </div>
+                <div style="display: flex; justify-content: space-between; padding: 6px 10px; background: rgba(16, 185, 129, 0.1); border-radius: 4px; border-left: 3px solid #10b981;">
+                  <span>▼ Normal Systolic / Diastolic Blood Pressure</span>
+                  <span style="color: #34d399; font-weight: bold;">-4.0% Protective</span>
+                </div>
+              </div>
+              <div style="margin-top: 12px; display: flex; gap: 10px; flex-wrap: wrap; align-items: center;">
+                <span class="calc-badge" style="background: rgba(99, 102, 241, 0.2); color: #a5b4fc; border: 1px solid rgba(99, 102, 241, 0.4);">
+                  📄 Publication Vector PDF with SHA-256 Seal
+                </span>
+                <code style="background: #0f172a; padding: 6px 10px; border-radius: 4px; font-size: 0.78rem; color: #38bdf8; border: 1px solid #1e293b;">
+                  $ python src/predict_pcos.py --benchmark
+                </code>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6.5: DISEASE BRANCH GALLERY -->
+    <section class="section section-dark" id="disease-branches">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">MULTI-DOMAIN CLINICAL COHORTS</span>
+          <h2 class="section-title">Specialized Disease Branch Digital Twins</h2>
+          <p class="section-lead">
+            Each disease branch is rendered with its own curated visual identity, color palette, and bespoke clinical widgets — built for deep, disease-specific longitudinal monitoring.
+          </p>
+        </div>
+
+        <div class="disease-gallery">
+          <a href="#workstations" class="disease-card disease-card-endo" style="text-decoration:none; color:inherit;">
+            <div class="disease-card-img">
+              <img src="assets/endometriosis_banner.png" alt="Endometriosis" loading="lazy">
+              <div class="disease-card-overlay">
+                <span class="disease-card-phase">PHASE I · rASRM Staging</span>
+              </div>
+            </div>
+            <div class="disease-card-body">
+              <span class="disease-eyebrow">ENDOMETRIOSIS &amp; ADENOMYOSIS</span>
+              <h3>Endometriosis Twin</h3>
+              <p>4-Quadrant Pelvic Lesion Heatmap, Inflammatory Flare Hazard Radar, and Deep Infiltrating Endo (DIE) MRI OCR.</p>
+              <span class="disease-card-arrow">Explore branch →</span>
+            </div>
+          </a>
+
+          <a href="#workstations" class="disease-card disease-card-diab" style="text-decoration:none; color:inherit;">
+            <div class="disease-card-img">
+              <img src="assets/diabetes_banner.png" alt="Diabetes" loading="lazy">
+              <div class="disease-card-overlay">
+                <span class="disease-card-phase">PHASE II · Glycemic TIR</span>
+              </div>
+            </div>
+            <div class="disease-card-body">
+              <span class="disease-eyebrow">DIABETES &amp; METABOLIC</span>
+              <h3>Diabetes Twin</h3>
+              <p>Time-In-Range (TIR 70–140) tracker, Postprandial Glucose Simulator, eA1c &amp; HOMA-IR engine.</p>
+              <span class="disease-card-arrow">Explore branch →</span>
+            </div>
+          </a>
+
+          <a href="#workstations" class="disease-card disease-card-pcos" style="text-decoration:none; color:inherit;">
+            <div class="disease-card-img">
+              <img src="assets/pcos_banner.png" alt="PCOS" loading="lazy">
+              <div class="disease-card-overlay">
+                <span class="disease-card-phase">PHASE III · Rotterdam 2023</span>
+              </div>
+            </div>
+            <div class="disease-card-body">
+              <span class="disease-eyebrow">PCOS / PCOD</span>
+              <h3>PCOS Twin</h3>
+              <p>Rotterdam Multi-Domain Consensus, 30-Day HPO Axis Neural ODE, Weibull Menses Forecaster.</p>
+              <span class="disease-card-arrow">Explore branch →</span>
+            </div>
+          </a>
+
+          <a href="#workstations" class="disease-card disease-card-pots" style="text-decoration:none; color:inherit;">
+            <div class="disease-card-img">
+              <img src="assets/autonomic_pots_banner.png" alt="POTS" loading="lazy">
+              <div class="disease-card-overlay">
+                <span class="disease-card-phase">PHASE IV · Orthostatic</span>
+              </div>
+            </div>
+            <div class="disease-card-body">
+              <span class="disease-eyebrow">POTS &amp; AUTONOMIC</span>
+              <h3>POTS Twin</h3>
+              <p>NASA 10-Minute Active Standing Orthostatic Delta, Baroreflex Sensitivity, Fludrocortisone Coach.</p>
+              <span class="disease-card-arrow">Explore branch →</span>
+            </div>
+          </a>
+
+          <a href="#workstations" class="disease-card disease-card-thyroid" style="text-decoration:none; color:inherit;">
+            <div class="disease-card-img">
+              <img src="assets/thyroid_banner.png" alt="Thyroid" loading="lazy">
+              <div class="disease-card-overlay">
+                <span class="disease-card-phase">PHASE V · Thyroid</span>
+              </div>
+            </div>
+            <div class="disease-card-body">
+              <span class="disease-eyebrow">THYROID &amp; MITOCHONDRIAL</span>
+              <h3>Thyroid Twin</h3>
+              <p>Barnes Morning BBT Nadir, TSH / Free T3:T4 Kinetics, RMR Mitochondrial Battery Calculator.</p>
+              <span class="disease-card-arrow">Explore branch →</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 7: WORKSTATION ECOSYSTEM -->
+    <section class="section" id="workstations">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">APPLICATION ECOSYSTEM</span>
+          <h2 class="section-title">The Four Desktop Clinical Workstations</h2>
+          <p class="section-lead">
+            ENDO-TWIN NEXUS delivers a comprehensive native desktop suite designed for patients, attending physicians, and researchers. Built in Python 3.14 with PySide6 (Qt6), our workstations run locally with zero cloud dependencies.
+          </p>
+        </div>
+
+        <div class="workstations-grid">
+          <div class="ws-card">
+            <div class="ws-header">
+              <span class="ws-icon ws-patient">👤</span>
+              <h4>Patient Workstation</h4>
+              <span class="ws-file">desktop/patient_app/main.py</span>
+            </div>
+            <p>Designed for daily patient self-tracking and digital twin interaction. Features personalized patient profile resolution, 23 clinical tabs, real-time sensor graphs, cycle calendars, daily symptoms logging, and PDF medical reports.</p>
+            <ul class="ws-features">
+              <li>Dynamic patient name &amp; profile switching</li>
+              <li>Live 6-channel wearable sensor graphs</li>
+              <li>Hormonal score &amp; ovulation prediction</li>
+              <li>Patient PDF &amp; Doctor Analysis exports</li>
+            </ul>
+            <div class="ws-command">
+              <code>./LAUNCH/PATIENT_WORKSTATION.sh</code>
+            </div>
+          </div>
+
+          <div class="ws-card">
+            <div class="ws-header">
+              <span class="ws-icon ws-doctor">⚕️</span>
+              <h4>Doctor Workstation</h4>
+              <span class="ws-file">desktop/doctor_app/main_enhanced.py</span>
+            </div>
+            <p>Clinical decision support tool for gynecologists and endocrinologists. Integrates multi-patient cohort triage, longitudinal physiological trajectories, automated Rotterdam classification, and HL7 FHIR R4 interoperability.</p>
+            <ul class="ws-features">
+              <li>Cohort triage &amp; risk stratification matrix</li>
+              <li>Longitudinal biomarker trend comparative analysis</li>
+              <li>Clinical decision support recommendations</li>
+              <li>HL7 / FHIR R4 bundle export for Hospital EMRs</li>
+            </ul>
+            <div class="ws-command">
+              <code>./LAUNCH/DOCTOR_WORKSTATION.sh</code>
+            </div>
+          </div>
+
+          <div class="ws-card">
+            <div class="ws-header">
+              <span class="ws-icon ws-unified">🌐</span>
+              <h4>Unified Command Center</h4>
+              <span class="ws-file">desktop/unified_workstation.py</span>
+            </div>
+            <p>Centralized multi-view workstation providing dual-pane synchronized monitoring, real-time serial hardware bridge telemetry, ultrasound sonogram viewer with follicle contours, and historical databases.</p>
+            <ul class="ws-features">
+              <li>Integrated hardware BLE/USB-Serial monitor</li>
+              <li>Ultrasound Sonogram AI diagnostic viewer</li>
+              <li>SQLite longitudinal database manager</li>
+              <li>Seamless tab switching across all tools</li>
+            </ul>
+            <div class="ws-command">
+              <code>./LAUNCH/COMPLETE_LAUNCHER.sh</code>
+            </div>
+          </div>
+
+          <div class="ws-card">
+            <div class="ws-header">
+              <span class="ws-icon ws-lab">⚙️</span>
+              <h4>Model Training &amp; Accuracy Lab</h4>
+              <span class="ws-file">desktop/model_trainer_widget.py</span>
+            </div>
+            <p>Dedicated machine learning lab. Ingests custom JSON files, cohort datasets, and REST APIs, trains Voting Ensembles, and calculates holdout accuracy, confusion matrices, and 5-domain complication performance.</p>
+            <ul class="ws-features">
+              <li>Multi-source data ingestion (JSON, Cohort, API)</li>
+              <li>Holdout accuracy verification (91.9% detection)</li>
+              <li>5-Domain complication surveillance testing (98.1%)</li>
+              <li>Model artifact export (.joblib, metrics, audit)</li>
+            </ul>
+            <div class="ws-command">
+              <code>python src/predict_pcos.py --benchmark</code>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 8: SYSTEM SPECIFICATIONS & RESEARCH CREDITS -->
+    <section class="section section-dark" id="specs">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">RESEARCH &amp; AUDITABILITY</span>
+          <h2 class="section-title">System Architecture &amp; Research Specifications</h2>
+          <p class="section-lead">
+            ENDO-TWIN NEXUS is conceived and authored by student researcher Aviral Singh as an open, scientifically rigorous, and privacy-preserving clinical digital twin platform.
+          </p>
+        </div>
+
+        <div class="specs-grid">
+          <div class="spec-card">
+            <h3>Technical Stack &amp; Software Environment</h3>
+            <table class="spec-table">
+              <tr>
+                <td>Lead Author &amp; Architect:</td>
+                <td><strong>Aviral Singh</strong> (Class 11 Student Researcher)</td>
+              </tr>
+              <tr>
+                <td>Core Runtime:</td>
+                <td>Python 3.14.7 (Garuda Linux / Ubuntu Linux)</td>
+              </tr>
+              <tr>
+                <td>GUI Framework:</td>
+                <td>PySide6 6.7+ (Native Qt6, Hardware Accelerated)</td>
+              </tr>
+              <tr>
+                <td>Machine Learning:</td>
+                <td>Scikit-Learn 1.6+, SciPy 1.15+, NumPy 2.0+</td>
+              </tr>
+              <tr>
+                <td>Visualization:</td>
+                <td>PyQtGraph, Custom SVG, HTML5 Canvas 2D</td>
+              </tr>
+              <tr>
+                <td>Data Storage:</td>
+                <td>Local SQLite3 with WAL Mode (Zero Cloud)</td>
+              </tr>
+              <tr>
+                <td>Interoperability:</td>
+                <td>HL7 FHIR Release 4 JSON Exporter</td>
+              </tr>
+            </table>
+          </div>
+
+          <div class="spec-card">
+            <h3>Diagnostic Performance Audit Matrix</h3>
+            <table class="spec-table">
+              <tr>
+                <td>PCOS / PCOD Detection:</td>
+                <td><strong class="text-emerald">91.91% Accuracy &bull; 0.9667 ROC-AUC</strong></td>
+              </tr>
+              <tr>
+                <td>Glycemic Complications:</td>
+                <td><strong class="text-emerald">100.0% Accuracy &bull; 1.0000 ROC-AUC</strong></td>
+              </tr>
+              <tr>
+                <td>Cardiovascular Complications:</td>
+                <td><strong class="text-emerald">98.53% Accuracy &bull; 0.9950 ROC-AUC</strong></td>
+              </tr>
+              <tr>
+                <td>Metabolic Adiposity Axis:</td>
+                <td><strong class="text-emerald">99.26% Accuracy &bull; 1.0000 ROC-AUC</strong></td>
+              </tr>
+              <tr>
+                <td>Endometrial Dysfunction:</td>
+                <td><strong class="text-emerald">100.0% Accuracy &bull; 1.0000 ROC-AUC</strong></td>
+              </tr>
+              <tr>
+                <td>Autonomic Stress Strain:</td>
+                <td><strong class="text-emerald">92.65% Accuracy &bull; 0.9774 ROC-AUC</strong></td>
+              </tr>
+              <tr>
+                <td>Average Complication Score:</td>
+                <td><strong class="text-cyan">98.09% Mean Accuracy &bull; 0.9945 Mean AUC</strong></td>
+              </tr>
+            </table>
+          </div>
+        </div>
+
+        <!-- FAQ Accordion -->
+        <div class="faq-container">
+          <h3 class="faq-title">Frequently Asked Questions</h3>
+          
+          <div class="faq-item">
+            <div class="faq-question">
+              <span>Why is a continuous digital twin superior to standard snapshot clinical blood work?</span>
+              <span class="faq-toggle">+</span>
+            </div>
+            <div class="faq-answer">
+              <p>Endocrine hormones follow strict circadian (24-hour) and infradian (28–35 day menstrual) rhythms. Single episodic blood tests miss nocturnal cortisol spikes, anovulatory temperature nadirs, and transient autonomic stress responses. The digital twin continuously tracks physiological biomarkers (HRV, basal skin temperature, electrodermal activity), establishing a personalized dynamic baseline that catches early shifts before irreversible multi-organ complications develop.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">
+              <span>How does ENDO-TWIN NEXUS guarantee patient privacy and HIPAA compliance?</span>
+              <span class="faq-toggle">+</span>
+            </div>
+            <div class="faq-answer">
+              <p>The entire platform operates under an absolute Local-First architectural paradigm. All telemetry streaming from the ESP32-S3 wearable, machine learning inference, patient profiles, and longitudinal databases execute entirely on the local device using SQLite. No patient data, biosensor stream, or clinical notes are ever transmitted to third-party cloud servers.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">
+              <span>Can the Model Training Lab import custom hospital or clinical cohort datasets?</span>
+              <span class="faq-toggle">+</span>
+            </div>
+            <div class="faq-answer">
+              <p>Yes. The integrated Model Training &amp; Accuracy Lab supports seamless ingestion of JSON files, raw cohort folders, and REST API endpoints. It automatically normalizes multi-center biomarkers, trains Voting Ensemble algorithms, conducts 75/25 holdout validation, and computes sensitivity, specificity, and multi-domain complication accuracy with verifiable audit logs.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <span class="brand-name">ENDO-TWIN <span class="brand-sub">NEXUS</span></span>
+        <p>Sense &bull; Model &bull; Predict &bull; Personalize &bull; Connect</p>
+        <p class="footer-copy">Research Platform &copy; 2026 Aviral Singh. Open Source Clinical Prototype.</p>
+      </div>
+
+      <div class="footer-links-group">
+        <h5>Quick Links</h5>
+        <a href="#overview">Overview</a>
+        <a href="#rotterdam">Rotterdam 2023</a>
+        <a href="#hardware">Wearable Hardware</a>
+        <a href="#digital-twin">Digital Twin AI</a>
+      </div>
+
+      <div class="footer-links-group">
+        <h5>Diagnostic Tools</h5>
+        <a href="#complications">5 Complication Domains</a>
+        <a href="#ultrasound">Ultrasound Sonogram AI</a>
+        <a href="#simulator">Inference Simulator</a>
+        <a href="#workstations">Desktop Workstations</a>
+      </div>
+
+      <div class="footer-disclaimer">
+        <h5>Scientific Disclaimer</h5>
+        <p>ENDO-TWIN NEXUS is an academic research prototype and clinical decision support framework developed for research, education, and physiological modeling. It does not replace independent professional medical diagnosis or clinical judgment by a licensed physician.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
